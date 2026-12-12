@@ -36,6 +36,8 @@ ul,ol{list-style:none}
 .btn--block{width:100%}
 .section{padding:clamp(72px,10vw,136px) 0}
 .section h2.display{font-size:clamp(1.8rem,3.6vw,2.9rem);margin-top:22px;max-width:15em}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
 @keyframes roll{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -46,6 +48,8 @@ ul,ol{list-style:none}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:16px;top:16px;z-index:100;background:var(--ink);color:var(--white);padding:10px 14px;border-radius:6px}
 .site-header{position:sticky;top:0;z-index:20;background:rgba(247,247,244,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.site-header{border-bottom:1px solid transparent;transition:border-color .25s ease}
+.site-header.scrolled{border-bottom-color:var(--line)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
 .logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:"Sora",var(--head);font-weight:700;font-size:16px;letter-spacing:.16em}
 .nav{display:flex;align-items:center;gap:30px}
@@ -79,7 +83,9 @@ ul,ol{list-style:none}
 <style>
 .hero{padding:clamp(48px,7vw,104px) 0 clamp(56px,7vw,104px);background:radial-gradient(70% 90% at 92% 0%,rgba(255,90,31,.11) 0%,rgba(255,90,31,0) 62%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,88px);align-items:start}
-.hero h1{font-size:clamp(2.4rem,5.2vw,4.1rem)}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;padding:7px 14px 7px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.7);font-size:13px;font-weight:500;letter-spacing:.02em;color:var(--gray)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem)}
 .hl{white-space:nowrap;background:linear-gradient(var(--accent),var(--accent)) 0 90%/100% .16em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero .lead{font-size:clamp(1.08rem,1.5vw,1.25rem);max-width:27em;margin-top:28px;color:var(--gray)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
@@ -140,7 +146,8 @@ legend{padding:0;margin-bottom:10px}
 <section class="hero" aria-labelledby="hero-title">
 <div class="wrap">
 <div>
-<h1 id="hero-title" class="display">Day-to-day IT solutions for <span class="hl">your business</span></h1>
+<p class="badge"><i></i>IT solutions company in Makati City</p>
+<h1 id="hero-title" class="display">IT solutions<br>for <span class="hl">your business</span></h1>
 <p class="lead">Conspergo builds websites, apps and custom software, and provides ongoing IT support for companies that do not keep an in-house IT team.</p>
 <div class="hero-actions">
 <a class="btn btn--white" href="https://wa.me/639999329836?text=Hello%20Conspergo%2C%20I%20would%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#chat"/></svg>WhatsApp +63 999 932 9836</a>
@@ -180,7 +187,28 @@ legend{padding:0;margin-bottom:10px}
 </section>
 
 <style>
-.projects{padding-top:clamp(24px,3vw,40px);padding-bottom:0;overflow:hidden}
+.trusted{padding:clamp(28px,3.5vw,44px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trusted .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
+.trusted ul{display:flex;flex-wrap:wrap;align-items:center;gap:24px clamp(32px,5.5vw,72px)}
+.trusted a{display:block;filter:grayscale(1);opacity:.62;mix-blend-mode:multiply;transition:filter .3s ease,opacity .3s ease}
+.trusted a:hover,.trusted a:focus-visible{filter:none;opacity:1}
+.trusted img{width:auto}
+</style>
+<section class="trusted" aria-labelledby="trusted-title">
+<div class="wrap">
+<h2 id="trusted-title" class="eyebrow">Trusted by</h2>
+<ul>
+<li><a href="https://www.geronimo.law/" target="_blank" rel="noopener"><img src="assets/clients/geronimo-law.svg" alt="Geronimo Law" width="189" height="32" loading="lazy" decoding="async"></a></li>
+<li><a href="http://www.strago.finance/" target="_blank" rel="noopener"><img src="assets/clients/strago.webp" alt="Strago" width="124" height="34" loading="lazy" decoding="async"></a></li>
+<li><a href="http://www.pulsointelligence.com/" target="_blank" rel="noopener"><img src="assets/clients/pulso.webp" alt="Pulso Intelligence" width="146" height="52" loading="lazy" decoding="async"></a></li>
+<li><a href="https://www.venturi.ph/" target="_blank" rel="noopener"><img src="assets/clients/venturi.svg" alt="Venturi" width="123" height="22" loading="lazy" decoding="async"></a></li>
+<li><a href="https://stride.ph/" target="_blank" rel="noopener"><img src="assets/clients/stride.svg" alt="Stride" width="119" height="22" loading="lazy" decoding="async"></a></li>
+</ul>
+</div>
+</section>
+
+<style>
+.projects{padding-top:clamp(64px,8vw,112px);padding-bottom:0;overflow:hidden}
 .marquee{margin-top:clamp(36px,4.5vw,60px)}
 .track{display:flex;width:max-content;animation:roll 60s linear infinite}
 .set{display:flex;gap:16px;padding-right:16px}
@@ -226,7 +254,10 @@ legend{padding:0;margin-bottom:10px}
 <style>
 .sites{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,72px)}
 .site a{display:flex;flex-direction:column;height:100%;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;transition:border-color .2s ease,box-shadow .2s ease}
-.site a:hover{border-color:var(--ink);box-shadow:0 30px 60px -44px rgba(16,20,19,.4)}
+.site a{transition:border-color .2s ease,box-shadow .25s ease,transform .25s ease}
+.site a:hover{border-color:var(--ink);box-shadow:0 30px 60px -40px rgba(16,20,19,.45);transform:translateY(-4px)}
+.site .go span{display:inline-block;transition:transform .2s ease}
+.site a:hover .go span{transform:translateX(4px)}
 .site .addr{display:flex;align-items:center;gap:5px;padding:10px 12px;border-bottom:1px solid var(--line)}
 .site .addr i{width:7px;height:7px;border-radius:50%;background:var(--line);flex-shrink:0}
 .site .addr span{margin-left:6px;padding:3px 10px;border-radius:999px;background:var(--soft);font-size:12px;color:var(--gray);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -277,7 +308,9 @@ legend{padding:0;margin-bottom:10px}
 <style>
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(40px,5vw,72px)}
 .line{background:var(--white);border-radius:14px;padding:clamp(26px,3.4vw,44px);box-shadow:0 40px 80px -52px rgba(16,20,19,.32),0 2px 6px rgba(16,20,19,.04)}
-.line>svg{width:32px;height:32px;margin-bottom:22px}
+.line{transition:box-shadow .25s ease,transform .25s ease}
+.line:hover{transform:translateY(-4px);box-shadow:0 50px 90px -52px rgba(16,20,19,.42),0 2px 6px rgba(16,20,19,.04)}
+.line>svg{width:28px;height:28px;margin-bottom:22px;padding:12px;box-sizing:content-box;border-radius:12px;background:var(--soft)}
 .line h3{font-family:var(--head);font-size:1.4rem;line-height:1.2;font-weight:600;letter-spacing:-0.02em}
 .line>p{margin-top:10px;color:var(--gray);max-width:28em}
 .line dl{margin-top:26px}
@@ -353,7 +386,8 @@ legend{padding:0;margin-bottom:10px}
 <style>
 .how{background:var(--soft)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(40px,5vw,72px);counter-reset:step}
-.steps li{counter-increment:step}
+.steps li{counter-increment:step;position:relative;padding-top:30px;border-top:1px solid var(--field)}
+.steps li::after{content:"";position:absolute;top:-1px;left:0;width:56px;height:2px;background:var(--accent)}
 .steps li::before{content:"0" counter(step);display:block;font-family:var(--head);font-weight:500;font-size:2.4rem;line-height:1;letter-spacing:-0.03em}
 .steps h3{font-family:var(--head);font-size:1.12rem;line-height:1.25;font-weight:600;letter-spacing:-0.02em;margin-top:22px}
 .steps p{margin-top:10px;font-size:15.5px;color:var(--gray);max-width:26em}
@@ -399,23 +433,23 @@ legend{padding:0;margin-bottom:10px}
 </section>
 
 <style>
-.trusted{padding:clamp(48px,6vw,80px) 0;border-top:1px solid var(--line)}
-.trusted .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
-.trusted ul{display:flex;flex-wrap:wrap;align-items:center;gap:24px clamp(32px,5.5vw,72px)}
-.trusted a{display:block;filter:grayscale(1);opacity:.62;mix-blend-mode:multiply;transition:filter .3s ease,opacity .3s ease}
-.trusted a:hover,.trusted a:focus-visible{filter:none;opacity:1}
-.trusted img{width:auto}
+.closing .box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 48px;padding:clamp(32px,5vw,64px);border-radius:16px;background:var(--soft)}
+.closing h2.display{margin-top:0;font-size:clamp(1.7rem,3.2vw,2.5rem)}
+.closing p{margin-top:12px;color:var(--gray);max-width:30em}
+.closing .acts{display:flex;flex-wrap:wrap;gap:12px}
 </style>
-<section class="trusted" aria-labelledby="trusted-title">
+<section class="section closing" aria-labelledby="closing-title" style="padding-top:0">
 <div class="wrap">
-<h2 id="trusted-title" class="eyebrow">Trusted by</h2>
-<ul>
-<li><a href="https://www.geronimo.law/" target="_blank" rel="noopener"><img src="assets/clients/geronimo-law.svg" alt="Geronimo Law" width="189" height="32" loading="lazy" decoding="async"></a></li>
-<li><a href="http://www.strago.finance/" target="_blank" rel="noopener"><img src="assets/clients/strago.webp" alt="Strago" width="124" height="34" loading="lazy" decoding="async"></a></li>
-<li><a href="http://www.pulsointelligence.com/" target="_blank" rel="noopener"><img src="assets/clients/pulso.webp" alt="Pulso Intelligence" width="146" height="52" loading="lazy" decoding="async"></a></li>
-<li><a href="https://www.venturi.ph/" target="_blank" rel="noopener"><img src="assets/clients/venturi.svg" alt="Venturi" width="123" height="22" loading="lazy" decoding="async"></a></li>
-<li><a href="https://stride.ph/" target="_blank" rel="noopener"><img src="assets/clients/stride.svg" alt="Stride" width="119" height="22" loading="lazy" decoding="async"></a></li>
-</ul>
+<div class="box">
+<div>
+<h2 id="closing-title" class="display">Tell us what your business needs</h2>
+<p>A short message is enough to start the conversation.</p>
+</div>
+<div class="acts">
+<a class="btn" href="#enquiry">Request a proposal</a>
+<a class="btn btn--white" href="https://wa.me/639999329836?text=Hello%20Conspergo%2C%20I%20would%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#chat"/></svg>WhatsApp</a>
+</div>
+</div>
 </div>
 </section>
 
@@ -482,6 +516,20 @@ form.addEventListener('submit', function (e) {
   window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Proposal request from the Conspergo website') + '&body=' + encodeURIComponent(body);
   msg.textContent = 'Your email app should open with the request ready to send. If it does not open, please write to ' + CONTACT_EMAIL + '.';
 });
+
+(function () {
+  var header = document.querySelector('.site-header');
+  function onScroll() { header.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+  var items = document.querySelectorAll('.section .wrap > .eyebrow, .section h2.display, .site, .line, .steps li, .panel, .faq details, .closing .box');
+  document.documentElement.classList.add('js');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = (i % 5) * 60 + 'ms'; io.observe(el); });
+})();
 </script>
 </body>
 </html>
