@@ -265,16 +265,6 @@ legend{padding:0;margin-bottom:10px}
 .site .frame img{width:auto;max-width:78%;height:auto;max-height:36px;mix-blend-mode:multiply}
 .sites--two .frame{aspect-ratio:16/5}
 .sites--two .frame img{max-height:44px}
-.site{position:relative}
-.peek{position:absolute;left:50%;bottom:calc(100% + 14px);z-index:6;width:448px;height:280px;display:flex;align-items:center;justify-content:center;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 40px 80px -28px rgba(16,20,19,.55);opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,8px);transition:opacity .2s ease,transform .2s ease,visibility .2s}
-.peek span{font-size:13px;color:var(--gray)}
-.peek iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform:scale(.35);transform-origin:0 0;background:var(--white)}
-.site:hover .peek,.site:focus-within .peek{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.sites>.site:first-child .peek{left:0;transform:translate(0,8px)}
-.sites>.site:first-child:hover .peek,.sites>.site:first-child:focus-within .peek{transform:translate(0,0)}
-.sites>.site:last-child .peek{left:auto;right:0;transform:translate(0,8px)}
-.sites>.site:last-child:hover .peek,.sites>.site:last-child:focus-within .peek{transform:translate(0,0)}
-@media (hover:none),(max-width:1040px){.peek{display:none}}
 .frame.live{position:relative;overflow:hidden;padding:0}
 .sites--two .frame.live{aspect-ratio:16/9}
 .frame.live span{font-family:var(--head);font-weight:600;font-size:1.5rem;letter-spacing:-0.02em;color:var(--gray)}
@@ -293,11 +283,11 @@ legend{padding:0;margin-bottom:10px}
 <p class="eyebrow">Websites</p>
 <h2 id="websites-title" class="display">Designed and built by Conspergo</h2>
 <ul class="sites">
-<li class="site"><a href="https://www.geronimo.law/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>geronimo.law</span></div><div class="frame"><img src="assets/clients/geronimo-law.svg" alt="Geronimo Law logo" width="189" height="32" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Law firm</span><strong>Geronimo Law</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a><div class="peek" aria-hidden="true" data-src="https://www.geronimo.law/"><span>geronimo.law</span></div></li>
-<li class="site"><a href="http://www.strago.finance/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>strago.finance</span></div><div class="frame"><img src="assets/clients/strago.webp" alt="Strago logo" width="124" height="34" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Accounting and audit</span><strong>Strago</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a><div class="peek" aria-hidden="true" data-src="http://www.strago.finance/"><span>strago.finance</span></div></li>
-<li class="site"><a href="https://www.venturi.ph/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>venturi.ph</span></div><div class="frame"><img src="assets/clients/venturi.svg" alt="Venturi logo" width="123" height="22" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Air conditioning</span><strong>Venturi</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a><div class="peek" aria-hidden="true" data-src="https://www.venturi.ph/"><span>venturi.ph</span></div></li>
-<li class="site"><a href="http://www.pulsointelligence.com/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>pulsointelligence.com</span></div><div class="frame"><img src="assets/clients/pulso.webp" alt="Pulso Intelligence logo" width="146" height="52" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Polling and research</span><strong>Pulso Intelligence</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a><div class="peek" aria-hidden="true" data-src="http://www.pulsointelligence.com/"><span>pulsointelligence.com</span></div></li>
-<li class="site"><a href="https://stride.ph/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>stride.ph</span></div><div class="frame"><img src="assets/clients/stride.svg" alt="Stride logo" width="119" height="22" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Car rental</span><strong>Stride</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a><div class="peek" aria-hidden="true" data-src="https://stride.ph/"><span>stride.ph</span></div></li>
+<li class="site"><a href="https://www.geronimo.law/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>geronimo.law</span></div><div class="frame"><img src="assets/clients/geronimo-law.svg" alt="Geronimo Law logo" width="189" height="32" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Law firm</span><strong>Geronimo Law</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a></li>
+<li class="site"><a href="http://www.strago.finance/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>strago.finance</span></div><div class="frame"><img src="assets/clients/strago.webp" alt="Strago logo" width="124" height="34" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Accounting and audit</span><strong>Strago</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a></li>
+<li class="site"><a href="https://www.venturi.ph/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>venturi.ph</span></div><div class="frame"><img src="assets/clients/venturi.svg" alt="Venturi logo" width="123" height="22" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Air conditioning</span><strong>Venturi</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a></li>
+<li class="site"><a href="http://www.pulsointelligence.com/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>pulsointelligence.com</span></div><div class="frame"><img src="assets/clients/pulso.webp" alt="Pulso Intelligence logo" width="146" height="52" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Polling and research</span><strong>Pulso Intelligence</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a></li>
+<li class="site"><a href="https://stride.ph/" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>stride.ph</span></div><div class="frame"><img src="assets/clients/stride.svg" alt="Stride logo" width="119" height="22" loading="lazy" decoding="async"></div><div class="info"><span class="cat">Car rental</span><strong>Stride</strong><span class="go">Visit website <span aria-hidden="true">&rarr;</span></span></div></a></li>
 </ul>
 </div>
 </section>
@@ -593,18 +583,6 @@ form.addEventListener('submit', function (e) {
 })();
 
 (function () {
-  if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.site .peek').forEach(function (p) {
-      var li = p.parentNode;
-      function load() {
-        if (p.querySelector('iframe')) return;
-        var f = document.createElement('iframe');
-        f.title = ''; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
-        f.src = p.getAttribute('data-src'); p.appendChild(f);
-      }
-      li.addEventListener('mouseenter', load); li.addEventListener('focusin', load);
-    });
-  }
   var lives = document.querySelectorAll('.frame.live');
   function fit(el) { var f = el.querySelector('iframe'); if (f) f.style.transform = 'scale(' + (el.clientWidth / 1280) + ')'; }
   if (!('IntersectionObserver' in window)) return;
