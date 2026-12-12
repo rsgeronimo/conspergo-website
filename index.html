@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conspergo website</title>
+<meta name="claude:search" content="One-page company website for Conspergo, an IT solutions company offering web, app and software development and managed IT services. Visitors read the services, see how an engagement starts, and fill in an enquiry form. White page with dark type, an orange square accent and the Conspergo pixel logo.">
+<meta name="description" content="Conspergo builds websites, apps and custom software, and provides managed IT services and helpdesk support for companies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow column of sections on white, ruled apart by hairlines; the orange square from the logo marks list items and steps. */
+:root{--ground:#FFFFFF;--tint:#F5F5F7;--ink:#16161D;--muted:#55555F;--line:#E2E2E8;--accent:#FF5A1F;--display:'Sora',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-0.02em}
+p{margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:12px}
+.lead{color:var(--muted);max-width:62ch}
+.btn{display:inline-block;font-family:var(--display);font-weight:600;font-size:15px;text-decoration:none;padding:14px 22px;border:2px solid var(--ink);background:var(--ink);color:#FFFFFF;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:var(--ink);color:#FFFFFF;padding:10px 14px;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:0.16em}
+nav{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;font-size:15px;font-weight:500}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+</style>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap">
+<a class="brand" href="#top" id="top" aria-label="Conspergo home">
+<svg width="36" height="36" viewBox="0 0 200 200" aria-hidden="true"><path d="M142.1 64.6 A55 55 0 1 0 142.1 135.4" fill="none" stroke="#16161D" stroke-width="34"/><rect x="147" y="87" width="26" height="26" fill="#FF5A1F"/></svg>
+<span>CONSPERGO</span>
+</a>
+<nav aria-label="Main">
+<a href="#services">Services</a>
+<a href="#process">How it works</a>
+<a href="#enquiry">Contact</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+
+<style>
+.hero{border-top:1px solid var(--line);padding:88px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,58px)}
+.hero p{font-size:19px;color:var(--muted);max-width:54ch;margin-top:22px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero .mark{justify-self:end;width:min(100%,300px);height:auto}
+@media (max-width:760px){.hero{padding:56px 0 64px}.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .mark{display:none}}
+</style>
+<div class="hero">
+<div class="wrap">
+<div>
+<h1>Software development and managed IT services</h1>
+<p>Conspergo builds websites, apps and custom software, and provides day-to-day IT support for companies that do not keep an in-house IT team.</p>
+<div class="actions">
+<a class="btn" href="#enquiry">Request a proposal</a>
+<a class="btn alt" href="#services">See our services</a>
+</div>
+</div>
+<svg class="mark" viewBox="0 0 200 200" aria-hidden="true"><path d="M142.1 64.6 A55 55 0 1 0 142.1 135.4" fill="none" stroke="#16161D" stroke-width="34"/><rect x="147" y="87" width="26" height="26" fill="#FF5A1F"/></svg>
+</div>
+</div>
+
+<style>
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.service{background:var(--tint);padding:36px 32px}
+.service h3{font-size:23px}
+.service>p{color:var(--muted);margin-top:10px}
+.service ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px}
+.service li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:14px}
+.service li::before{content:"";width:12px;height:12px;background:var(--accent);margin-top:8px}
+.service strong{display:block;font-weight:600}
+.service li span{color:var(--muted);font-size:16px}
+@media (max-width:760px){.services{grid-template-columns:minmax(0,1fr)}.service{padding:28px 22px}}
+</style>
+<section id="services">
+<div class="wrap">
+<h2>Services</h2>
+<p class="lead">Two lines of work, which a client can take separately or together.</p>
+<div class="services">
+<div class="service">
+<h3>Web, app and software development</h3>
+<p>We design, build and maintain software for your customers and your staff.</p>
+<ul>
+<li><div><strong>Websites</strong><span>Company websites and landing pages that load quickly and are easy to keep up to date.</span></div></li>
+<li><div><strong>Web applications</strong><span>Portals, dashboards and internal systems that run in the browser.</span></div></li>
+<li><div><strong>Mobile apps</strong><span>Apps for iOS and Android, from first design to release in the app stores.</span></div></li>
+<li><div><strong>Custom software</strong><span>Systems built around your own process and connected to the tools you already use.</span></div></li>
+</ul>
+</div>
+<div class="service">
+<h3>Managed IT services</h3>
+<p>We look after your company's IT as your managed service provider (MSP).</p>
+<ul>
+<li><div><strong>IT helpdesk</strong><span>A support desk that your staff can contact for everyday IT problems.</span></div></li>
+<li><div><strong>Accounts and devices</strong><span>Setup and management of user accounts, email and laptops, including for staff who join or leave.</span></div></li>
+<li><div><strong>Updates and backups</strong><span>Software updates, security patches and backups carried out on a regular schedule.</span></div></li>
+<li><div><strong>Software and vendors</strong><span>Licences, subscriptions and dealings with your internet, software and hardware suppliers.</span></div></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.steps li{border-top:2px solid var(--ink);padding-top:20px}
+.steps .n{font-family:var(--display);font-weight:700;font-size:15px;display:flex;align-items:center;gap:10px}
+.steps .n::before{content:"";width:12px;height:12px;background:var(--accent)}
+.steps h3{font-size:20px;margin-top:14px}
+.steps p{color:var(--muted);margin-top:8px;font-size:16px}
+@media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="process">
+<div class="wrap">
+<h2>How it works</h2>
+<ol class="steps">
+<li><div class="n">Step 1</div><h3>Tell us what you need</h3><p>Send the enquiry form with a short description of the project or of the IT support your company requires.</p></li>
+<li><div class="n">Step 2</div><h3>Receive a proposal</h3><p>We reply with the scope of work, the timeline and the fee, and we answer your questions before you decide.</p></li>
+<li><div class="n">Step 3</div><h3>We start the work</h3><p>A development project begins with design, and a support engagement begins with setting up your staff on the helpdesk.</p></li>
+</ol>
+</div>
+</section>
+
+<style>
+.enquiry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px}
+.contact{display:grid;gap:18px;margin-top:28px;font-size:16px}
+.contact dt{font-weight:600}
+.contact dd{margin:2px 0 0;color:var(--muted)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1 / -1}
+label{font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--ground);border:1px solid #8A8A96;border-radius:0;padding:12px 14px;width:100%}
+textarea{min-height:130px;resize:vertical}
+#form-status{grid-column:1 / -1;color:var(--muted);font-size:15px;min-height:1.6em}
+@media (max-width:760px){.enquiry{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="enquiry">
+<div class="wrap enquiry">
+<div>
+<h2>Request a proposal</h2>
+<p class="lead">Describe what you need and we will reply with a proposal.</p>
+<dl class="contact">
+<div><dt>Email</dt><dd>[email address]</dd></div>
+<div><dt>WhatsApp</dt><dd>[mobile number]</dd></div>
+<div><dt>Office</dt><dd>[office address]</dd></div>
+</dl>
+</div>
+<form id="enquiry-form" novalidate>
+<div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+<div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="f-mobile">Mobile (optional)</label><input id="f-mobile" name="mobile" type="tel" autocomplete="tel"></div>
+<div class="field full"><label for="f-service">Service</label>
+<select id="f-service" name="service">
+<option>Website</option>
+<option>Web application</option>
+<option>Mobile app</option>
+<option>Custom software</option>
+<option>Managed IT services</option>
+<option>Not sure yet</option>
+</select></div>
+<div class="field full"><label for="f-message">What do you need?</label><textarea id="f-message" name="message" required></textarea></div>
+<div class="field full"><button class="btn" type="submit" style="justify-self:start">Send enquiry</button></div>
+<p id="form-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+</style>
+<footer>
+<div class="wrap">
+<span>© 2026 Conspergo. All rights reserved.</span>
+<span>Details sent through the enquiry form are used only to answer your request.</span>
+</div>
+</footer>
+
+<script>
+// Set the mailbox that should receive enquiries. Leave empty until the mailbox exists.
+var CONTACT_EMAIL = '';
+var form = document.getElementById('enquiry-form');
+var statusEl = document.getElementById('form-status');
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var d = new FormData(form);
+  if (!d.get('name') || !d.get('email') || !d.get('message')) {
+    statusEl.textContent = 'Please fill in your name, your email and a description of what you need.';
+    return;
+  }
+  if (!CONTACT_EMAIL) {
+    statusEl.textContent = 'This form is not connected to a mailbox yet, so your enquiry has not been sent.';
+    return;
+  }
+  var body = 'Name: ' + d.get('name') + '\nCompany: ' + (d.get('company') || '') + '\nEmail: ' + d.get('email') + '\nMobile: ' + (d.get('mobile') || '') + '\nService: ' + d.get('service') + '\n\n' + d.get('message');
+  window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Enquiry: ' + d.get('service')) + '&body=' + encodeURIComponent(body);
+  statusEl.textContent = 'Your email app should open with the enquiry ready to send. If it does not open, please write to ' + CONTACT_EMAIL + '.';
+});
+</script>
+</body>
+</html>
