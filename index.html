@@ -160,9 +160,9 @@ textarea{min-height:130px;resize:vertical}
 <h2>Request a proposal</h2>
 <p class="lead">Describe what you need and we will reply with a proposal.</p>
 <dl class="contact">
-<div><dt>Email</dt><dd>[email address]</dd></div>
-<div><dt>WhatsApp</dt><dd>[mobile number]</dd></div>
-<div><dt>Office</dt><dd>[office address]</dd></div>
+<div><dt>Email</dt><dd><a href="mailto:contact@conspergo.com">contact@conspergo.com</a></dd></div>
+<div><dt>WhatsApp</dt><dd><a href="https://wa.me/639999329836">+63 999 932 9836</a></dd></div>
+<div><dt>Office</dt><dd>6/F Valero One Center, Leviste St., Makati City</dd></div>
 </dl>
 </div>
 <form id="enquiry-form" novalidate>
@@ -200,8 +200,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:
 </footer>
 
 <script>
-// Set the mailbox that should receive enquiries. Leave empty until the mailbox exists.
-var CONTACT_EMAIL = '';
+// The mailbox that receives enquiries.
+var CONTACT_EMAIL = 'contact@conspergo.com';
 var form = document.getElementById('enquiry-form');
 var statusEl = document.getElementById('form-status');
 form.addEventListener('submit', function (e) {
