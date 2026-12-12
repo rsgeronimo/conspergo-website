@@ -91,13 +91,15 @@ ul,ol{list-style:none}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .hero .sub{margin-top:24px;font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--muted);max-width:30em}
 .hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.proof{margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
-.proof p{font-size:13.5px;font-weight:500;color:var(--muted)}
-.proof ul{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:16px}
+.proof{grid-column:1/-1;display:flex;align-items:center;gap:clamp(20px,4vw,56px);margin-top:clamp(4px,1vw,12px);padding-top:28px;border-top:1px solid var(--line)}
+.proof p{flex:none;font-size:13.5px;font-weight:500;color:var(--muted);white-space:nowrap}
+.proof ul{flex:1;min-width:0;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:clamp(12px,3vw,40px)}
+.proof li{flex:0 1 auto;min-width:0}
 .proof a{display:block;filter:grayscale(1);opacity:.6;transition:filter .3s ease,opacity .3s ease}
 .proof a:hover,.proof a:focus-visible{filter:none;opacity:1}
-.proof img{width:auto;height:18px}
-.proof img.tall{height:28px}
+.proof img{display:block;width:auto;max-width:100%;height:22px;object-fit:contain}
+.proof img.tall{height:34px}
+@media (max-width:700px){.proof{flex-direction:column;align-items:flex-start;gap:14px}.proof ul{width:100%;flex:none}.proof img{height:16px}.proof img.tall{height:24px}}
 .visual{position:relative;padding:0 0 46px 34px}
 .visual .photo{width:100%;height:auto;aspect-ratio:5/5.2;object-fit:cover;border-radius:28px}
 .visual .work{position:absolute;left:0;bottom:0;width:62%;background:#FFFFFF;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(14,17,22,.45)}
@@ -108,6 +110,7 @@ ul,ol{list-style:none}
 .visual figcaption{position:absolute;right:0;bottom:0;max-width:34%;font-size:13px;line-height:1.45;color:var(--muted);text-align:right}
 @media (max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.visual{padding-left:0}.visual .photo{aspect-ratio:3/2}.visual .work{left:12px}}
 @media (max-width:520px){.visual{padding-bottom:0}.visual .work{position:static;width:100%;margin-top:14px}.visual figcaption{position:static;max-width:none;text-align:left;margin-top:10px}}
+.top .btn{white-space:nowrap}
 </style>
 <section class="hero" aria-labelledby="hero-title">
 <div class="wrap">
@@ -119,6 +122,13 @@ ul,ol{list-style:none}
 <a class="btn" href="#contact">Request a proposal<svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="btn btn--ghost" href="https://wa.me/639999329836?text=Hello%20Conspergo%2C%20I%20would%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener"><svg width="19" height="19" aria-hidden="true"><use href="#chat"/></svg>WhatsApp us</a>
 </div>
+
+</div>
+<figure class="visual">
+<img class="photo" src="assets/hero/team.webp" alt="Three colleagues working together at a laptop in a bright office" width="1200" height="800" fetchpriority="high" decoding="async">
+<div class="work"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>stride.ph</span></div><img src="assets/hero/stride.webp" alt="Home page of the Stride car rental website" width="800" height="500" decoding="async"></div>
+<figcaption>In the window: stride.ph, built by Conspergo.</figcaption>
+</figure>
 <div class="proof">
 <p>Trusted by</p>
 <ul>
@@ -129,12 +139,6 @@ ul,ol{list-style:none}
 <li><a href="https://stride.ph/" target="_blank" rel="noopener"><img src="assets/clients/stride.svg" alt="Stride" width="119" height="22" decoding="async"></a></li>
 </ul>
 </div>
-</div>
-<figure class="visual">
-<img class="photo" src="assets/hero/team.webp" alt="Three colleagues working together at a laptop in a bright office" width="1200" height="800" fetchpriority="high" decoding="async">
-<div class="work"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>stride.ph</span></div><img src="assets/hero/stride.webp" alt="Home page of the Stride car rental website" width="800" height="500" decoding="async"></div>
-<figcaption>In the window: stride.ph, built by Conspergo.</figcaption>
-</figure>
 </div>
 </section>
 
