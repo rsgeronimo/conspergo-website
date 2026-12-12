@@ -48,6 +48,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 </a>
 <nav aria-label="Main">
 <a href="#services">Services</a>
+<a href="#projects">Projects</a>
 <a href="#process">How it works</a>
 <a href="#enquiry">Contact</a>
 </nav>
@@ -121,6 +122,53 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 </section>
 
 <style>
+.projects{overflow:hidden;padding-bottom:72px}
+.marquee{margin-top:40px}
+.track{display:flex;width:max-content;animation:roll 60s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.set{display:flex;gap:16px;padding:0 16px 0 0;margin:0;list-style:none}
+.project{position:relative;flex:0 0 auto;width:clamp(220px,23vw,290px);aspect-ratio:4/5;overflow:hidden;background:var(--ink)}
+.project::before{content:"";position:absolute;top:20px;left:20px;width:14px;height:14px;background:var(--accent)}
+.project img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.project .cap{position:absolute;inset:auto 0 0 0;display:flex;flex-direction:column;gap:4px;padding:56px 20px 20px;color:#FFFFFF;background:linear-gradient(180deg,rgba(22,22,29,0) 0%,rgba(22,22,29,.8) 100%)}
+.project .cat{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;opacity:.86}
+.project strong{font-family:var(--display);font-size:19px;line-height:1.2;font-weight:600;letter-spacing:-0.02em}
+.project .loc{font-size:14px;line-height:1.4;opacity:.86}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.marquee{overflow-x:auto;padding-bottom:8px}.set[aria-hidden]{display:none}}
+</style>
+<section class="projects" id="projects">
+<div class="wrap">
+<h2>Sample projects</h2>
+<p class="lead">Business systems of the kind we build for clients.</p>
+</div>
+<div class="marquee">
+<div class="track">
+<ul class="set">
+<li class="project"><div class="cap"><span class="cat">Accounting</span><strong>Computerized accounting system (CAS)</strong><span class="loc">Books of accounts and financial reports</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Payroll</span><strong>Payroll system</strong><span class="loc">Salaries, deductions and payslips</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Retail</span><strong>Point of sale (POS)</strong><span class="loc">Sales, receipts and inventory</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Compliance</span><strong>Corporate compliance</strong><span class="loc">Filings, permits and deadlines</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Tax</span><strong>Tax filing</strong><span class="loc">Returns prepared and tracked</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Operations</span><strong>Enterprise resource planning (ERP)</strong><span class="loc">Purchasing, inventory and finance in one system</span></div></li>
+<li class="project"><div class="cap"><span class="cat">People</span><strong>HR system</strong><span class="loc">Employee records, leave and attendance</span></div></li>
+<li class="project"><div class="cap"><span class="cat">More</span><strong>Other IT solutions</strong><span class="loc">Everyday systems that a business needs</span></div></li>
+</ul>
+<ul class="set" aria-hidden="true">
+<li class="project"><div class="cap"><span class="cat">Accounting</span><strong>Computerized accounting system (CAS)</strong><span class="loc">Books of accounts and financial reports</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Payroll</span><strong>Payroll system</strong><span class="loc">Salaries, deductions and payslips</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Retail</span><strong>Point of sale (POS)</strong><span class="loc">Sales, receipts and inventory</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Compliance</span><strong>Corporate compliance</strong><span class="loc">Filings, permits and deadlines</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Tax</span><strong>Tax filing</strong><span class="loc">Returns prepared and tracked</span></div></li>
+<li class="project"><div class="cap"><span class="cat">Operations</span><strong>Enterprise resource planning (ERP)</strong><span class="loc">Purchasing, inventory and finance in one system</span></div></li>
+<li class="project"><div class="cap"><span class="cat">People</span><strong>HR system</strong><span class="loc">Employee records, leave and attendance</span></div></li>
+<li class="project"><div class="cap"><span class="cat">More</span><strong>Other IT solutions</strong><span class="loc">Everyday systems that a business needs</span></div></li>
+</ul>
+</div>
+</div>
+</section>
+
+<style>
 .steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .steps li{border-top:2px solid var(--ink);padding-top:20px}
 .steps .n{font-family:var(--display);font-weight:700;font-size:15px;display:flex;align-items:center;gap:10px}
@@ -137,6 +185,26 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 <li><div class="n">Step 2</div><h3>Receive a proposal</h3><p>We reply with the scope of work, the timeline and the fee, and we answer your questions before you decide.</p></li>
 <li><div class="n">Step 3</div><h3>We start the work</h3><p>A development project begins with design, and a support engagement begins with setting up your staff on the helpdesk.</p></li>
 </ol>
+</div>
+</section>
+
+<style>
+.trusted{padding:56px 0}
+.trusted .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
+.trusted h2{font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+.trusted ul{display:flex;flex-wrap:wrap;align-items:center;gap:24px clamp(32px,5.5vw,72px);list-style:none;margin:0;padding:0}
+.trusted a{display:block;filter:grayscale(1);opacity:.62;mix-blend-mode:multiply;transition:filter .3s ease,opacity .3s ease}
+.trusted a:hover,.trusted a:focus-visible{filter:none;opacity:1}
+.trusted img{display:block;width:auto;max-width:100%}
+</style>
+<section class="trusted" aria-labelledby="trusted-title">
+<div class="wrap">
+<h2 id="trusted-title">Trusted by</h2>
+<ul>
+<li><a href="https://www.geronimo.law/" target="_blank" rel="noopener"><img src="assets/clients/geronimo-law.svg" alt="Geronimo Law" width="189" height="32" loading="lazy" decoding="async"></a></li>
+<li><a href="http://www.strago.finance/" target="_blank" rel="noopener"><img src="assets/clients/strago.webp" alt="Strago" width="124" height="34" loading="lazy" decoding="async"></a></li>
+<li><a href="https://www.venturi.ph/" target="_blank" rel="noopener"><img src="assets/clients/venturi.svg" alt="Venturi" width="123" height="22" loading="lazy" decoding="async"></a></li>
+</ul>
 </div>
 </section>
 
