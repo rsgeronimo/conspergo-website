@@ -287,24 +287,46 @@ legend{padding:0;margin-bottom:10px}
 </section>
 
 <style>
-.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(28px,4vw,48px);margin-top:clamp(40px,5vw,72px)}
-.service{display:flex;flex-direction:column;gap:12px}
-.service svg{width:30px;height:30px;margin-bottom:10px}
-.service h3{font-family:var(--head);font-size:1.12rem;line-height:1.25;font-weight:600;letter-spacing:-0.02em}
-.service p{font-size:15.5px;color:var(--gray);max-width:26em}
-@media (max-width:980px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.services{grid-template-columns:minmax(0,1fr)}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(40px,5vw,72px)}
+.line{background:var(--white);border-radius:14px;padding:clamp(26px,3.4vw,44px);box-shadow:0 40px 80px -52px rgba(16,20,19,.32),0 2px 6px rgba(16,20,19,.04)}
+.line>svg{width:32px;height:32px;margin-bottom:22px}
+.line h3{font-family:var(--head);font-size:1.4rem;line-height:1.2;font-weight:600;letter-spacing:-0.02em}
+.line>p{margin-top:10px;color:var(--gray);max-width:28em}
+.line dl{margin-top:26px}
+.line dl div{padding:16px 0;border-top:1px solid var(--line)}
+.line dl div:last-child{padding-bottom:0}
+.line dt{font-weight:600}
+.line dd{margin-top:2px;font-size:15.5px;color:var(--gray)}
+@media (max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="section" id="services" aria-labelledby="services-title">
 <div class="wrap">
 <p class="eyebrow">Services</p>
-<h2 id="services-title" class="display">Web, app and software development</h2>
-<ul class="services">
-<li class="service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 9h19"/></svg><h3>Websites</h3><p>Company websites and landing pages that load quickly and are easy to keep up to date.</p></li>
-<li class="service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="8" height="8" rx="1.5"/><rect x="13.5" y="3.5" width="8" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="8" height="9" rx="1.5"/><rect x="2.5" y="14.5" width="8" height="6" rx="1.5"/></svg><h3>Web applications</h3><p>Portals, dashboards and internal systems that run in the browser.</p></li>
-<li class="service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><h3>Mobile apps</h3><p>Apps for iOS and Android, from first design to release in the app stores.</p></li>
-<li class="service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m13.5 5-3 14"/></svg><h3>Custom software</h3><p>Systems built around your own process and connected to the tools you already use.</p></li>
-</ul>
+<h2 id="services-title" class="display">Software development and managed IT</h2>
+<div class="duo">
+<div class="line">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m13.5 5-3 14"/></svg>
+<h3>Web, app and software development</h3>
+<p>We design, build and maintain software for your customers and your staff.</p>
+<dl>
+<div><dt>Websites</dt><dd>Company websites and landing pages that load quickly and are easy to keep up to date.</dd></div>
+<div><dt>Web applications</dt><dd>Portals, dashboards and internal systems that run in the browser.</dd></div>
+<div><dt>Mobile apps</dt><dd>Apps for iOS and Android, from first design to release in the app stores.</dd></div>
+<div><dt>Custom software</dt><dd>Systems built around your own process and connected to the tools you already use.</dd></div>
+</dl>
+</div>
+<div class="line">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+<h3>Managed IT services</h3>
+<p>We look after your company's IT as your managed service provider (MSP).</p>
+<dl>
+<div><dt>IT helpdesk</dt><dd>A support desk that your staff can contact for everyday IT problems.</dd></div>
+<div><dt>Accounts and devices</dt><dd>Setup and management of user accounts, email and laptops, including for staff who join or leave.</dd></div>
+<div><dt>Updates and backups</dt><dd>Software updates, security patches and backups carried out on a regular schedule.</dd></div>
+<div><dt>Software and vendors</dt><dd>Licences, subscriptions and dealings with your internet, software and hardware suppliers.</dd></div>
+</dl>
+</div>
+</div>
 </div>
 </section>
 
@@ -322,20 +344,19 @@ legend{padding:0;margin-bottom:10px}
 .panel dd{margin-top:4px;font-size:15px;color:rgba(247,247,244,.72)}
 @media (max-width:900px){.panel{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="section managed" aria-labelledby="managed-title">
+<section class="section managed" id="remote-it" aria-labelledby="remote-title">
 <div class="wrap">
 <div class="panel">
 <div>
-<p class="eyebrow">Managed IT services</p>
-<h2 id="managed-title" class="display">An IT department for your company</h2>
-<p class="body">We look after your company's IT as your managed service provider, so that your staff always have someone to call.</p>
-<a class="btn" href="https://wa.me/639999329836?text=Hello%20Conspergo%2C%20I%20would%20like%20to%20ask%20about%20managed%20IT%20services." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#chat"/></svg>Ask about IT support</a>
+<p class="eyebrow">Special service</p>
+<h2 id="remote-title" class="display">Your remote IT department</h2>
+<p class="body">For a company with no IT staff of its own, Conspergo serves as the whole IT department and works with your team remotely.</p>
+<a class="btn" href="https://wa.me/639999329836?text=Hello%20Conspergo%2C%20I%20would%20like%20to%20ask%20about%20a%20remote%20IT%20department." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#chat"/></svg>Ask about this service</a>
 </div>
 <dl>
-<div><dt>IT helpdesk</dt><dd>A support desk that your staff can contact for everyday IT problems.</dd></div>
-<div><dt>Accounts and devices</dt><dd>Setup and management of user accounts, email and laptops, including for staff who join or leave.</dd></div>
-<div><dt>Updates and backups</dt><dd>Software updates, security patches and backups carried out on a regular schedule.</dd></div>
-<div><dt>Software and vendors</dt><dd>Licences, subscriptions and dealings with your internet, software and hardware suppliers.</dd></div>
+<div><dt>A team that knows your company</dt><dd>The same people handle your account, so they come to know your staff, your systems and your suppliers.</dd></div>
+<div><dt>Support and development together</dt><dd>One team answers everyday IT requests and also builds the websites and systems your company needs.</dd></div>
+<div><dt>Advice on IT decisions</dt><dd>We advise on equipment, software and IT spending, as an in-house IT head would.</dd></div>
 </dl>
 </div>
 </div>
