@@ -269,6 +269,24 @@ legend{padding:0;margin-bottom:10px}
 </section>
 
 <style>
+.sites--two{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.sites--two .info{padding:28px 26px 24px;gap:8px}
+.sites--two strong{font-size:1.5rem}
+.site p{font-size:15.5px;color:var(--gray);max-width:30em;margin-top:4px}
+@media (max-width:760px){.sites--two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="section" id="software" aria-labelledby="software-title" style="padding-bottom:0">
+<div class="wrap">
+<p class="eyebrow">Software</p>
+<h2 id="software-title" class="display">Software built by Conspergo</h2>
+<ul class="sites sites--two">
+<li class="site"><a href="https://www.strago.finance/libro" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>strago.finance/libro</span></div><div class="info"><span class="cat">Accounting system</span><strong>Libro</strong><p>A simple accounting system with only the functions needed to comply with the BIR rules on computerized accounting systems.</p><span class="go">View product <span aria-hidden="true">&rarr;</span></span></div></a></li>
+<li class="site"><a href="https://www.strago.finance/payroll" target="_blank" rel="noopener"><div class="addr" aria-hidden="true"><i></i><i></i><i></i><span>strago.finance/payroll</span></div><div class="info"><span class="cat">Payroll system</span><strong>Strago Payroll</strong><p>A simple payroll system native to Philippine labor, tax and social welfare compliance requirements.</p><span class="go">View product <span aria-hidden="true">&rarr;</span></span></div></a></li>
+</ul>
+</div>
+</section>
+
+<style>
 .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(28px,4vw,48px);margin-top:clamp(40px,5vw,72px)}
 .service{display:flex;flex-direction:column;gap:12px}
 .service svg{width:30px;height:30px;margin-bottom:10px}
