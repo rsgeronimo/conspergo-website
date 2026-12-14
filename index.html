@@ -254,17 +254,23 @@ ul,ol{list-style:none}
 .sub-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:clamp(40px,5vw,64px);padding-bottom:16px;border-bottom:1px solid var(--line)}
 .sub-h h3{font-family:var(--head);font-weight:600;font-size:1.15rem;letter-spacing:-0.02em}
 .sub-h span{font-size:14px;color:var(--muted)}
-.sites{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:24px}
-.site a{position:relative;display:flex;flex-direction:column;height:100%;padding:14px 14px 20px;background:#FFFFFF;border:1px solid var(--line);border-radius:18px;text-decoration:none;transition:border-color .2s ease,transform .25s ease,box-shadow .25s ease}
+.sites{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:24px}
+.site{grid-column:span 2}
+.site:nth-child(-n+2){grid-column:span 3}
+.site a{display:flex;flex-direction:column;height:100%;background:#FFFFFF;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:border-color .2s ease,transform .25s ease,box-shadow .25s ease}
 .site a:hover{border-color:var(--ink);transform:translateY(-4px);box-shadow:0 24px 48px -32px rgba(14,17,22,.45)}
-.site .logo-box{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;padding:16px;border-radius:12px;background:var(--band)}
-.site .logo-box img{width:auto;max-width:80%;height:auto;max-height:34px;mix-blend-mode:multiply}
-.site .cat{margin-top:18px;padding:0 6px;font-size:13px;color:var(--muted)}
-.site strong{padding:0 6px;font-family:var(--head);font-weight:600;font-size:1.05rem;line-height:1.25;letter-spacing:-0.02em}
-.site .dom{margin-top:auto;padding:14px 6px 0;font-size:13.5px;font-weight:500;color:var(--muted)}
-.site .go{position:absolute;top:24px;right:24px;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#FFFFFF;border:1px solid var(--line);transition:background .2s ease,color .2s ease,border-color .2s ease}
+.site .bar{display:flex;align-items:center;gap:5px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.site .bar i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.site .bar span{margin-left:8px;padding:2px 11px;border-radius:999px;background:var(--band);font-size:12px;color:var(--muted)}
+.site .frame{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;overflow:hidden;background:var(--band);border-bottom:1px solid var(--line)}
+.site .frame .fb{width:auto;max-width:46%;height:auto;max-height:44px;mix-blend-mode:multiply}
+.site .frame .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.site .info{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 18px}
+.site .info>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.site .cat{font-size:13px;color:var(--muted)}
+.site strong{font-family:var(--head);font-weight:600;font-size:1.1rem;line-height:1.25;letter-spacing:-0.02em}
+.site .go{flex:none;display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#FFFFFF;border:1px solid var(--line);transition:background .2s ease,color .2s ease,border-color .2s ease}
 .site a:hover .go{background:var(--ink);border-color:var(--ink);color:#FFFFFF}
-.soft{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
 .app a{display:flex;flex-direction:column;height:100%;background:#FFFFFF;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:border-color .2s ease,transform .25s ease,box-shadow .25s ease}
 .app a:hover{border-color:var(--ink);transform:translateY(-4px);box-shadow:0 30px 60px -36px rgba(14,17,22,.45)}
 .app .bar{display:flex;align-items:center;gap:5px;padding:10px 14px;border-bottom:1px solid var(--line)}
@@ -281,10 +287,9 @@ ul,ol{list-style:none}
 .app .more{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:18px;font-size:14.5px;font-weight:600}
 .app .more svg{transition:transform .2s ease}
 .app a:hover .more svg{transform:translateX(4px)}
-@media (max-width:1040px){.sites{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.sites{grid-template-columns:repeat(2,minmax(0,1fr))}.site,.site:nth-child(-n+2){grid-column:auto}}
 @media (max-width:760px){.soft{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.sites{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:400px){.sites{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.sites{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec work" id="work" aria-labelledby="work-title">
 <div class="wrap">
@@ -292,11 +297,11 @@ ul,ol{list-style:none}
 <h2 id="work-title" class="h2">Built by Conspire</h2>
 <div class="sub-h"><h3>Websites</h3><span>Designed and built by Conspire</span></div>
 <ul class="sites">
-<li class="site"><a href="https://www.geronimo.law/" target="_blank" rel="noopener"><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span><span class="logo-box"><img src="assets/clients/geronimo-law.svg" alt="Geronimo Law logo" width="189" height="32" loading="lazy" decoding="async"></span><span class="cat">Law firm</span><strong>Geronimo Law</strong><span class="dom">geronimo.law</span></a></li>
-<li class="site"><a href="http://www.strago.finance/" target="_blank" rel="noopener"><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span><span class="logo-box"><img src="assets/clients/strago.webp" alt="Strago logo" width="124" height="34" loading="lazy" decoding="async"></span><span class="cat">Accounting and audit</span><strong>Strago</strong><span class="dom">strago.finance</span></a></li>
-<li class="site"><a href="https://www.venturi.ph/" target="_blank" rel="noopener"><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span><span class="logo-box"><img src="assets/clients/venturi.svg" alt="Venturi logo" width="123" height="22" loading="lazy" decoding="async"></span><span class="cat">Air conditioning</span><strong>Venturi</strong><span class="dom">venturi.ph</span></a></li>
-<li class="site"><a href="http://www.pulsointelligence.com/" target="_blank" rel="noopener"><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span><span class="logo-box"><img src="assets/clients/pulso.webp" alt="Pulso Intelligence logo" width="146" height="52" loading="lazy" decoding="async"></span><span class="cat">Polling and research</span><strong>Pulso Intelligence</strong><span class="dom">pulsointelligence.com</span></a></li>
-<li class="site"><a href="https://stride.ph/" target="_blank" rel="noopener"><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span><span class="logo-box"><img src="assets/clients/stride.svg" alt="Stride logo" width="119" height="22" loading="lazy" decoding="async"></span><span class="cat">Car rental</span><strong>Stride</strong><span class="dom">stride.ph</span></a></li>
+<li class="site"><a href="https://www.geronimo.law/" target="_blank" rel="noopener" aria-label="Geronimo Law, geronimo.law"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>geronimo.law</span></div><div class="frame live" data-src="https://www.geronimo.law/" data-h="800"><img class="fb" src="assets/clients/geronimo-law.svg" alt="" width="189" height="32" loading="lazy" decoding="async"></div><div class="info"><div><span class="cat">Law firm</span><strong>Geronimo Law</strong></div><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span></div></a></li>
+<li class="site"><a href="https://www.strago.finance/" target="_blank" rel="noopener" aria-label="Strago, strago.finance"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>strago.finance</span></div><div class="frame live" data-src="https://www.strago.finance/" data-h="800"><img class="fb" src="assets/clients/strago.webp" alt="" width="124" height="34" loading="lazy" decoding="async"></div><div class="info"><div><span class="cat">Accounting and audit</span><strong>Strago</strong></div><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span></div></a></li>
+<li class="site"><a href="https://www.venturi.ph/" target="_blank" rel="noopener" aria-label="Venturi, venturi.ph"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>venturi.ph</span></div><div class="frame live" data-src="https://www.venturi.ph/" data-h="800"><img class="fb" src="assets/clients/venturi.svg" alt="" width="180" height="32" loading="lazy" decoding="async"></div><div class="info"><div><span class="cat">Air conditioning</span><strong>Venturi</strong></div><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span></div></a></li>
+<li class="site"><a href="https://www.pulsointelligence.com/" target="_blank" rel="noopener" aria-label="Pulso Intelligence, pulsointelligence.com"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>pulsointelligence.com</span></div><div class="frame live" data-src="https://www.pulsointelligence.com/" data-h="800"><img class="fb" src="assets/clients/pulso.webp" alt="" width="120" height="43" loading="lazy" decoding="async"></div><div class="info"><div><span class="cat">Polling and research</span><strong>Pulso Intelligence</strong></div><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span></div></a></li>
+<li class="site"><a href="https://stride.ph/" target="_blank" rel="noopener" aria-label="Stride, stride.ph"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>stride.ph</span></div><div class="frame"><img class="shot" src="assets/sites/stride.webp" alt="Home page of the Stride website" width="960" height="600" loading="lazy" decoding="async"></div><div class="info"><div><span class="cat">Car rental</span><strong>Stride</strong></div><span class="go" aria-hidden="true"><svg width="15" height="15"><use href="#up"/></svg></span></div></a></li>
 </ul>
 <div class="sub-h"><h3>Software</h3><span>Products in use today</span></div>
 <ul class="soft">
@@ -592,6 +597,7 @@ form.addEventListener('submit', function (e) {
       var f = document.createElement('iframe');
       f.title = ''; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
       f.addEventListener('load', function () { el.classList.add('loaded'); });
+      var h = el.getAttribute('data-h'); if (h) f.style.height = h + 'px';
       f.src = el.getAttribute('data-src'); el.appendChild(f); fit(el);
     });
   }, { rootMargin: '300px' });
