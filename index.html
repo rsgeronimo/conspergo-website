@@ -100,17 +100,9 @@ ul,ol{list-style:none}
 .proof img{display:block;width:auto;max-width:100%;height:22px;object-fit:contain}
 .proof img.tall{height:34px}
 @media (max-width:700px){.proof{flex-direction:column;align-items:flex-start;gap:14px}.proof ul{width:100%;flex:none}.proof img{height:16px}.proof img.tall{height:24px}}
-.visual{position:relative;padding:0 0 46px 34px}
-.visual .photo{width:100%;height:auto;aspect-ratio:5/5.2;object-fit:cover;border-radius:28px}
-.visual .work{position:absolute;left:0;bottom:0;width:62%;background:#FFFFFF;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(14,17,22,.45)}
-.visual .bar{display:flex;align-items:center;gap:5px;padding:8px 10px;border-bottom:1px solid var(--line)}
-.visual .bar i{width:7px;height:7px;border-radius:50%;background:var(--line)}
-.visual .bar span{margin-left:6px;padding:2px 10px;border-radius:999px;background:var(--band);font-size:11.5px;color:var(--muted)}
-.visual .work img{width:100%;height:auto}
-.visual figcaption{position:absolute;right:0;bottom:0;max-width:34%;font-size:13px;line-height:1.45;color:var(--muted);text-align:right}
-@media (max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.visual{padding-left:0}.visual .photo{aspect-ratio:3/2}.visual .work{left:12px}}
-@media (max-width:520px){.visual{padding-bottom:0}.visual .work{position:static;width:100%;margin-top:14px}.visual figcaption{position:static;max-width:none;text-align:left;margin-top:10px}}
-.top .btn{white-space:nowrap}
+.visual{position:relative}
+.visual .photo{display:block;width:100%;height:auto;aspect-ratio:5/5.2;object-fit:cover;border-radius:28px}
+@media (max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.visual .photo{aspect-ratio:3/2}}
 </style>
 <section class="hero" aria-labelledby="hero-title">
 <div class="wrap">
@@ -126,8 +118,6 @@ ul,ol{list-style:none}
 </div>
 <figure class="visual">
 <img class="photo" src="assets/hero/team.webp" alt="Three colleagues working together at a laptop in a bright office" width="1200" height="800" fetchpriority="high" decoding="async">
-<div class="work"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>stride.ph</span></div><img src="assets/hero/stride.webp" alt="Home page of the Stride car rental website" width="800" height="500" decoding="async"></div>
-<figcaption>In the window: stride.ph, built by Conspire.</figcaption>
 </figure>
 <div class="proof">
 <p>Trusted by</p>
