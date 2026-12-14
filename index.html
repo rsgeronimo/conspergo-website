@@ -214,6 +214,52 @@ ul,ol{list-style:none}
 </section>
 
 <style>
+.systems{overflow:hidden;padding-top:0;padding-bottom:clamp(72px,9vw,128px)}
+.marquee{margin-top:clamp(36px,4.5vw,60px)}
+.track{display:flex;width:max-content;animation:roll 64s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.set{display:flex;gap:18px;padding-right:18px}
+.project{position:relative;flex:0 0 auto;width:clamp(230px,24vw,300px);aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--night)}
+.project img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.project:hover img{transform:scale(1.04)}
+.project .cap{position:absolute;inset:auto 0 0 0;display:flex;flex-direction:column;gap:4px;padding:64px 22px 22px;color:#FFFFFF;background:linear-gradient(180deg,rgba(14,17,22,0) 0%,rgba(14,17,22,.86) 100%)}
+.project .cat{font-size:12.5px;font-weight:500;opacity:.85}
+.project strong{font-family:var(--head);font-size:1.1rem;line-height:1.2;font-weight:600;letter-spacing:-0.02em}
+.project .loc{font-size:14px;line-height:1.4;opacity:.85}
+@media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto;padding-bottom:8px}.set[aria-hidden]{display:none}}
+</style>
+<section class="sec systems" id="systems" aria-labelledby="systems-title">
+<div class="wrap">
+<span class="kicker">Sample projects</span>
+<h2 id="systems-title" class="h2">Systems we build</h2>
+</div>
+<div class="marquee">
+<div class="track">
+<ul class="set">
+<li class="project"><img src="assets/projects/cas.webp" alt="Hand on a calculator beside a financial document" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Accounting</span><strong>Computerized accounting system (CAS)</strong><span class="loc">Books of accounts and financial reports</span></div></li>
+<li class="project"><img src="assets/projects/payroll.webp" alt="Hands counting banknotes beside a calculator and documents" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Payroll</span><strong>Payroll system</strong><span class="loc">Salaries, deductions and payslips</span></div></li>
+<li class="project"><img src="assets/projects/pos.webp" alt="Card payment terminal on a counter" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Retail</span><strong>Point of sale (POS)</strong><span class="loc">Sales, receipts and inventory</span></div></li>
+<li class="project"><img src="assets/projects/compliance.webp" alt="Person signing a document at a table" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Compliance</span><strong>Corporate compliance</strong><span class="loc">Filings, permits and deadlines</span></div></li>
+<li class="project"><img src="assets/projects/tax.webp" alt="Hand with a pen over stamped documents beside a calculator" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Tax</span><strong>Tax filing</strong><span class="loc">Returns prepared and tracked</span></div></li>
+<li class="project"><img src="assets/projects/erp.webp" alt="Warehouse worker checking stock on a tablet" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Operations</span><strong>Enterprise resource planning (ERP)</strong><span class="loc">Purchasing, inventory and finance in one system</span></div></li>
+<li class="project"><img src="assets/projects/hr.webp" alt="Job interview at an office table, seen from above" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">People</span><strong>HR system</strong><span class="loc">Employee records, leave and attendance</span></div></li>
+<li class="project"><img src="assets/projects/other.webp" alt="Hands connecting network cables to a switch" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">More</span><strong>Other IT solutions</strong><span class="loc">Everyday systems that a business needs</span></div></li>
+</ul>
+<ul class="set" aria-hidden="true">
+<li class="project"><img src="assets/projects/cas.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Accounting</span><strong>Computerized accounting system (CAS)</strong><span class="loc">Books of accounts and financial reports</span></div></li>
+<li class="project"><img src="assets/projects/payroll.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Payroll</span><strong>Payroll system</strong><span class="loc">Salaries, deductions and payslips</span></div></li>
+<li class="project"><img src="assets/projects/pos.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Retail</span><strong>Point of sale (POS)</strong><span class="loc">Sales, receipts and inventory</span></div></li>
+<li class="project"><img src="assets/projects/compliance.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Compliance</span><strong>Corporate compliance</strong><span class="loc">Filings, permits and deadlines</span></div></li>
+<li class="project"><img src="assets/projects/tax.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Tax</span><strong>Tax filing</strong><span class="loc">Returns prepared and tracked</span></div></li>
+<li class="project"><img src="assets/projects/erp.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Operations</span><strong>Enterprise resource planning (ERP)</strong><span class="loc">Purchasing, inventory and finance in one system</span></div></li>
+<li class="project"><img src="assets/projects/hr.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">People</span><strong>HR system</strong><span class="loc">Employee records, leave and attendance</span></div></li>
+<li class="project"><img src="assets/projects/other.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">More</span><strong>Other IT solutions</strong><span class="loc">Everyday systems that a business needs</span></div></li>
+</ul>
+</div>
+</div>
+</section>
+
+<style>
 .work{background:var(--band)}
 .sub-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:clamp(40px,5vw,64px);padding-bottom:16px;border-bottom:1px solid var(--line)}
 .sub-h h3{font-family:var(--head);font-weight:600;font-size:1.15rem;letter-spacing:-0.02em}
@@ -271,53 +317,6 @@ ul,ol{list-style:none}
 </section>
 
 <style>
-.systems{overflow:hidden;padding-bottom:clamp(72px,9vw,128px)}
-.marquee{margin-top:clamp(36px,4.5vw,60px)}
-.track{display:flex;width:max-content;animation:roll 64s linear infinite}
-.marquee:hover .track{animation-play-state:paused}
-.set{display:flex;gap:18px;padding-right:18px}
-.project{position:relative;flex:0 0 auto;width:clamp(230px,24vw,300px);aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--night)}
-.project img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.project:hover img{transform:scale(1.04)}
-.project .cap{position:absolute;inset:auto 0 0 0;display:flex;flex-direction:column;gap:4px;padding:64px 22px 22px;color:#FFFFFF;background:linear-gradient(180deg,rgba(14,17,22,0) 0%,rgba(14,17,22,.86) 100%)}
-.project .cat{font-size:12.5px;font-weight:500;opacity:.85}
-.project strong{font-family:var(--head);font-size:1.1rem;line-height:1.2;font-weight:600;letter-spacing:-0.02em}
-.project .loc{font-size:14px;line-height:1.4;opacity:.85}
-@media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto;padding-bottom:8px}.set[aria-hidden]{display:none}}
-</style>
-<section class="sec systems" id="systems" aria-labelledby="systems-title">
-<div class="wrap">
-<span class="kicker">Sample projects</span>
-<h2 id="systems-title" class="h2">Systems we build</h2>
-</div>
-<div class="marquee">
-<div class="track">
-<ul class="set">
-<li class="project"><img src="assets/projects/cas.webp" alt="Hand on a calculator beside a financial document" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Accounting</span><strong>Computerized accounting system (CAS)</strong><span class="loc">Books of accounts and financial reports</span></div></li>
-<li class="project"><img src="assets/projects/payroll.webp" alt="Hands counting banknotes beside a calculator and documents" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Payroll</span><strong>Payroll system</strong><span class="loc">Salaries, deductions and payslips</span></div></li>
-<li class="project"><img src="assets/projects/pos.webp" alt="Card payment terminal on a counter" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Retail</span><strong>Point of sale (POS)</strong><span class="loc">Sales, receipts and inventory</span></div></li>
-<li class="project"><img src="assets/projects/compliance.webp" alt="Person signing a document at a table" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Compliance</span><strong>Corporate compliance</strong><span class="loc">Filings, permits and deadlines</span></div></li>
-<li class="project"><img src="assets/projects/tax.webp" alt="Hand with a pen over stamped documents beside a calculator" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Tax</span><strong>Tax filing</strong><span class="loc">Returns prepared and tracked</span></div></li>
-<li class="project"><img src="assets/projects/erp.webp" alt="Warehouse worker checking stock on a tablet" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Operations</span><strong>Enterprise resource planning (ERP)</strong><span class="loc">Purchasing, inventory and finance in one system</span></div></li>
-<li class="project"><img src="assets/projects/hr.webp" alt="Job interview at an office table, seen from above" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">People</span><strong>HR system</strong><span class="loc">Employee records, leave and attendance</span></div></li>
-<li class="project"><img src="assets/projects/other.webp" alt="Hands connecting network cables to a switch" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">More</span><strong>Other IT solutions</strong><span class="loc">Everyday systems that a business needs</span></div></li>
-</ul>
-<ul class="set" aria-hidden="true">
-<li class="project"><img src="assets/projects/cas.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Accounting</span><strong>Computerized accounting system (CAS)</strong><span class="loc">Books of accounts and financial reports</span></div></li>
-<li class="project"><img src="assets/projects/payroll.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Payroll</span><strong>Payroll system</strong><span class="loc">Salaries, deductions and payslips</span></div></li>
-<li class="project"><img src="assets/projects/pos.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Retail</span><strong>Point of sale (POS)</strong><span class="loc">Sales, receipts and inventory</span></div></li>
-<li class="project"><img src="assets/projects/compliance.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Compliance</span><strong>Corporate compliance</strong><span class="loc">Filings, permits and deadlines</span></div></li>
-<li class="project"><img src="assets/projects/tax.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Tax</span><strong>Tax filing</strong><span class="loc">Returns prepared and tracked</span></div></li>
-<li class="project"><img src="assets/projects/erp.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">Operations</span><strong>Enterprise resource planning (ERP)</strong><span class="loc">Purchasing, inventory and finance in one system</span></div></li>
-<li class="project"><img src="assets/projects/hr.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">People</span><strong>HR system</strong><span class="loc">Employee records, leave and attendance</span></div></li>
-<li class="project"><img src="assets/projects/other.webp" alt="" width="520" height="650" loading="lazy" decoding="async"><div class="cap"><span class="cat">More</span><strong>Other IT solutions</strong><span class="loc">Everyday systems that a business needs</span></div></li>
-</ul>
-</div>
-</div>
-</section>
-
-<style>
-.stack{padding-top:0}
 .stack dl{margin-top:clamp(32px,4vw,52px);border-top:1px solid var(--line)}
 .stack .row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px 32px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
 .stack dt{font-family:var(--head);font-weight:600;font-size:1.05rem;letter-spacing:-0.02em}
